@@ -1,4 +1,4 @@
-# Hi, I'm Kerem Barbaros Karnabat
+# Kerem Barbaros Karnabat
 
 I build developer tools, AI-assisted workflows, and game systems to make software and game development faster and simpler. I have a background in **Computer Programming** and I'm currently studying **Digital Game Design**.
 
